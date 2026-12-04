@@ -69,7 +69,7 @@ The semester GPA is:
 
 If the previous record is 16 GPA-bearing credits at a 3.50 CGPA, the estimate becomes:
 
-`(16 × 3.50 + 15.00) / (16 + 4) = 3.61`
+`(16 × 3.50 + 15.00) / (16 + 4) = 3.55`
 
 The program displays results to two decimal places.
 
