@@ -1,0 +1,27 @@
+name: C build and tests
+
+on:
+  push:
+    branches: [main, "portfolio/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install Clang
+        run: sudo apt-get update && sudo apt-get install -y clang
+
+      - name: Build and test with GCC
+        run: make clean all test CC=gcc
+
+      - name: Build and test with Clang
+        run: make clean all test CC=clang

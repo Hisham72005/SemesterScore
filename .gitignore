@@ -1,0 +1,11 @@
+# Build output
+/build/
+/*.o
+*.out
+SemesterScore
+SemesterScore.exe
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
