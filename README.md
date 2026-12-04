@@ -22,13 +22,13 @@ For a quick demo you can also paste main.c into an online C compiler and select 
 
 Enter 2 courses. Use Data Structures, 3 credits, 4.00 points and Digital Logic Lab, 1 credit, 3.00 points. The report shows 3.75 because (3 × 4 + 1 × 3) / 4 = 3.75. Then enter 16 previous credits and a previous CGPA of 3.50. The new estimate is (16 × 3.50 + 15) / 20 = 3.55. Try entering 5 for grade points to demonstrate validation.
 
-## Code walkthrough (English + Bangla)
+## How the code works
 
-1. Course struct একই course-এর name, credits আর grade points একসাথে রাখে।
-2. main() reads the course count and fills an array. Loop-এর প্রতি ধাপে একটি course যোগ হয়।
-3. read_line() reads a complete answer, including spaces in a course name. read_number() checks the numerical range and asks again after invalid input.
-4. print_report() প্রতিটি course-এর credits × points যোগ করে। ওই যোগফলকে মোট credits দিয়ে ভাগ করলেই semester GPA।
-5. Back in main(), previous credits শূন্য হলে program শেষ হয়। বেশি হলে previous CGPA এবং এই semester-এর result দিয়ে combined estimate দেখায়।
+1. The `Course` structure stores the name, credits, and grade points for one course.
+2. `main()` asks how many courses to include. Each time through the loop, it reads one course and adds it to the array.
+3. `read_line()` reads a full line so course names can contain spaces. `read_number()` checks each numeric answer and prompts again if the entry is invalid.
+4. `print_report()` multiplies each course's credits by its grade points, adds the results, and divides by the total credits to calculate the semester GPA.
+5. If you enter zero previous credits, the program ends after the semester report. Otherwise, `main()` combines your previous CGPA and credits with this semester's results to estimate your new CGPA.
 
 ## Assumptions
 
